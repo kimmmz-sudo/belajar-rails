@@ -1,0 +1,58 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+
+ /* Layout umum */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+/* Tiap task */
+#tasks > div {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+}
+
+/* Link tombol */
+a {
+  color: #4a90d9;
+  text-decoration: none;
+  margin-right: 8px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Tombol filter */
+.filter-links {
+  margin-bottom: 16px;
+}
+
+/* Notifikasi sukses */
+p[style] {
+  padding: 20px;
+ 
+  border-radius: 6px;
+  margin-bottom: 16px;
+}

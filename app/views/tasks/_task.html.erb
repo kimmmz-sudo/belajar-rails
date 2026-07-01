@@ -1,0 +1,29 @@
+<div id="<%= dom_id task %>">
+  <div>
+    <strong>Title:</strong>
+    <%= task.title %>
+  </div>
+
+  <div>
+    <strong>Status:</strong>
+    <% if task.completed %>
+      <span style="color: green;">✅ Selesai</span>
+    <% else %>
+      <span style="color: red;">❌ Belum selesai</span>
+    <% end %>
+  </div>
+
+  <div>
+    <strong>Deadline:</strong>
+    <% if task.deadline.present? %>
+      <span style="color: <%= task.deadline_soon? ? 'red' : 'black' %>;">
+        <%= task.deadline %>
+        <% if task.deadline_soon? %>
+          ⚠️ Mepet!
+        <% end %>
+      </span>
+    <% else %>
+      Tidak ada deadline
+    <% end %>
+  </div>
+</div>
